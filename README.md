@@ -21,8 +21,8 @@ Edit `apps.json` and add another object inside the `apps` array:
   "features": ["Feature one", "Feature two"],
   "packageId": "com.example.myapp",
   "updated": "2026-12-10",
-  "downloadUrl": "https://github.com/YOUR-USERNAME/my-app/releases/latest/download/my-app.apk",
-  "releaseUrl": "https://github.com/YOUR-USERNAME/my-app/releases",
+  "downloadUrl": https://github.com/ArslanCooks/BankPathPakistan/releases/latest/download/BankPath.Pakistan_v1.0.apk",
+  "releaseUrl": "https://github.com/[YOUR-USERNAME](https://github.com/ArslanCooks/BankPathPakistan/releases/latest/download/BankPath.Pakistan_v1.0.apk)/my-app/releases",
   "icon": "📱"
 }
 ```
