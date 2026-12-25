@@ -1,17 +1,10 @@
-ARSLAN COOKS WEBSITE UPDATE
+ARSLAN COOKS POSTER DISPLAY FIX
 
-All five website files in this ZIP belong in the repository ROOT folder,
-alongside index.html. The two poster images are intentionally at the root:
-- bankpath-promo.jpg
-- dusk-sleep-promo.jpg
+The two promotional posters are embedded directly in index.html. The previous package incorrectly labelled WebP image data as JPEG, which caused browsers to show broken-image icons. This version uses the correct image/webp MIME type.
 
-Upload/replace these files in the main branch:
+Upload/replace these files in the repository root (main branch):
 - index.html
-- store-buttons.css
 - promo-images.css
-- bankpath-promo.jpg
-- dusk-sleep-promo.jpg
+- store-buttons.css
 
-Keep your existing style.css, script.js, and assets/favicon.svg unchanged.
-The updated index.html references both poster images from the root folder.
-Commit the uploaded files to publish the update.
+Keep your existing style.css, script.js, assets folder, and APK release links. Commit changes, wait for GitHub Pages to publish, then refresh the site.
