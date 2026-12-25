@@ -1,0 +1,49 @@
+/* Arslan Cooks promotional poster presentation */
+.ac-promo-frame {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0 !important;
+  min-width: 0;
+  min-height: 0 !important;
+  height: auto !important;
+  overflow: hidden;
+  background: #071b45 !important;
+  border-radius: 18px;
+}
+.ac-promo-frame img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain;
+  object-position: center;
+}
+.ac-dusk-promo {
+  display: block !important;
+  width: 100%;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  padding: 0 !important;
+  overflow: hidden;
+  background: #e9e5ff !important;
+  aspect-ratio: auto !important;
+}
+.ac-dusk-promo img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain;
+  object-position: center;
+}
+/* Prevent inherited card-art positioning from overlaying the poster. */
+.ac-dusk-promo::before,
+.ac-dusk-promo::after,
+.ac-promo-frame::before,
+.ac-promo-frame::after { content: none !important; display: none !important; }
+@media (max-width: 760px) {
+  .ac-promo-frame { border-radius: 15px; }
+  .ac-dusk-promo { border-radius: 18px 18px 0 0; }
+}
