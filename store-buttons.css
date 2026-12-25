@@ -29,3 +29,25 @@
 .featured-content .app-description{max-width:420px}
 .featured-content .store-download-button{max-width:100%}
 @media(max-width:760px){.store-app-icon{width:59px;height:59px;min-width:59px;border-radius:17px}.store-app-info h3{font-size:26px}.store-download-button{min-height:65px}.store-app-card .app-card-body{padding:20px}}
+
+
+/* Dusk Sleep card: isolated styles to prevent collisions with the original theme */
+.ac-dusk-card .ac-dusk-body { display:block !important; padding:22px !important; }
+.ac-dusk-card .ac-dusk-heading { display:flex !important; align-items:center !important; gap:15px !important; width:100% !important; margin:0 0 17px !important; }
+.ac-dusk-card .ac-dusk-icon { display:flex !important; align-items:center !important; justify-content:center !important; flex:0 0 62px !important; width:62px !important; height:62px !important; border-radius:18px !important; background:linear-gradient(145deg,#252a48,#6874a8) !important; color:#eef0ff !important; font-size:34px !important; line-height:1 !important; box-shadow:0 7px 20px rgba(20,30,25,.13) !important; }
+.ac-dusk-card .ac-dusk-title { display:block !important; min-width:0 !important; flex:1 1 auto !important; }
+.ac-dusk-card .ac-dusk-title h4 { display:block !important; margin:0 !important; padding:0 !important; color:#17191d !important; font-family:'Manrope',sans-serif !important; font-size:21px !important; font-weight:800 !important; line-height:1.25 !important; letter-spacing:-.5px !important; }
+.ac-dusk-card .ac-dusk-title p { display:block !important; margin:5px 0 0 !important; padding:0 !important; color:#818991 !important; font-size:12px !important; line-height:1.4 !important; }
+.ac-dusk-card .ac-dusk-description { display:block !important; margin:0 0 18px !important; padding:0 !important; color:#818991 !important; font-size:14px !important; line-height:1.75 !important; }
+.ac-dusk-card .ac-dusk-meta { display:flex !important; align-items:center !important; justify-content:space-between !important; gap:12px !important; width:100% !important; margin:0 0 17px !important; padding:13px 0 !important; border-top:1px solid #e8e8e8 !important; border-bottom:1px solid #e8e8e8 !important; }
+.ac-dusk-card .ac-dusk-meta span { display:inline !important; position:static !important; width:auto !important; height:auto !important; min-width:0 !important; max-width:none !important; margin:0 !important; padding:0 !important; border:0 !important; border-radius:0 !important; background:transparent !important; color:#858b91 !important; font-size:12px !important; font-weight:500 !important; line-height:1.4 !important; letter-spacing:normal !important; white-space:normal !important; transform:none !important; box-shadow:none !important; }
+.ac-dusk-card a.ac-dusk-download { all:unset !important; box-sizing:border-box !important; display:flex !important; align-items:center !important; justify-content:flex-start !important; gap:13px !important; width:100% !important; min-height:68px !important; margin:0 !important; padding:12px 17px !important; border:0 !important; border-radius:14px !important; background:#171b1e !important; color:#fff !important; text-decoration:none !important; cursor:pointer !important; box-shadow:0 8px 20px rgba(23,27,30,.12) !important; }
+.ac-dusk-card a.ac-dusk-download:focus-visible { outline:3px solid #70b98d !important; outline-offset:3px !important; }
+.ac-dusk-card .ac-dusk-download-icon { display:flex !important; align-items:center !important; justify-content:center !important; flex:0 0 31px !important; width:31px !important; height:31px !important; color:#fff !important; }
+.ac-dusk-card .ac-dusk-download-icon svg { display:block !important; width:26px !important; height:26px !important; }
+.ac-dusk-card .ac-dusk-download-label { display:flex !important; flex:1 1 auto !important; flex-direction:column !important; min-width:0 !important; gap:3px !important; color:#fff !important; }
+.ac-dusk-card .ac-dusk-download-label strong { display:block !important; margin:0 !important; padding:0 !important; color:#fff !important; font-size:14px !important; font-weight:700 !important; line-height:1.25 !important; }
+.ac-dusk-card .ac-dusk-download-label small { display:block !important; margin:0 !important; padding:0 !important; color:#d1d7d3 !important; font-size:10px !important; line-height:1.3 !important; }
+.ac-dusk-card .ac-dusk-download-arrow { display:block !important; position:static !important; flex:0 0 auto !important; margin:0 !important; padding:0 !important; color:#fff !important; background:transparent !important; border:0 !important; border-radius:0 !important; font-size:23px !important; font-weight:700 !important; line-height:1 !important; }
+.ac-dusk-card .ac-dusk-hint { display:block !important; margin:11px 0 0 !important; padding:0 !important; color:#92979c !important; font-size:11px !important; line-height:1.5 !important; }
+@media(max-width:600px) { .ac-dusk-card .ac-dusk-body { padding:20px !important; } }
