@@ -1,0 +1,31 @@
+/* Arslan Cooks app-store style app icons and prominent APK buttons */
+.store-app-heading{display:flex;align-items:center;gap:15px;margin-bottom:19px}
+.store-app-icon{width:66px;height:66px;min-width:66px;border-radius:19px;display:flex;align-items:center;justify-content:center;font-family:'Manrope',sans-serif;font-size:34px;font-weight:800;box-shadow:0 7px 20px rgba(20,30,25,.13)}
+.bankpath-store-icon{color:#e4f7e9;background:linear-gradient(145deg,#204e38,#102e20)}
+.dusk-store-icon{color:#eef0ff;background:linear-gradient(145deg,#252a48,#6874a8)}
+.store-app-info{min-width:0}
+.store-app-info h3,.store-app-info h4{margin:0;font-family:'Manrope',sans-serif;font-weight:800;letter-spacing:-.7px}
+.store-app-info h3{font-size:29px;line-height:1.15}
+.store-app-info h4{font-size:19px;line-height:1.3}
+.store-app-info .app-tagline{margin:5px 0 0}
+.store-category{margin:4px 0 0;color:#818991;font-size:11px}
+.store-download-button{display:flex;align-items:center;gap:13px;width:100%;min-height:68px;box-sizing:border-box;padding:12px 17px;margin-top:19px;border-radius:14px;background:#171b1e;color:#fff;text-decoration:none;box-shadow:0 8px 20px rgba(23,27,30,.12);transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.store-download-button:hover{background:#2b3430;transform:translateY(-2px);box-shadow:0 12px 25px rgba(23,27,30,.17)}
+.store-download-button:focus-visible{outline:3px solid #70b98d;outline-offset:3px}
+.store-download-icon{width:31px;height:31px;display:grid;place-items:center;flex:0 0 31px}
+.store-download-icon svg{display:block;width:26px;height:26px}
+.store-download-text{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}
+.store-download-text strong{font-size:14px;font-weight:700;line-height:1.25}
+.store-download-text small{font-size:10px;color:#d1d7d3;line-height:1.3}
+.store-download-arrow{font-size:23px;font-weight:700;line-height:1}
+.store-app-card .app-card-body{padding:21px}
+.store-app-card .app-card-body>p:not(.card-download-hint){min-height:0;margin:15px 0 0;font-size:11px;line-height:1.8;color:#818991}
+.store-app-card .app-meta{margin-top:19px}
+.store-app-card .store-download-button{margin-top:17px}
+.store-app-card .card-download-hint{margin-top:10px}
+.featured-content .store-app-heading{margin-bottom:17px}
+.featured-content .store-app-heading .app-kicker{margin-bottom:7px}
+.featured-content .store-app-heading .app-tagline{margin-bottom:0}
+.featured-content .app-description{max-width:420px}
+.featured-content .store-download-button{max-width:100%}
+@media(max-width:760px){.store-app-icon{width:59px;height:59px;min-width:59px;border-radius:17px}.store-app-info h3{font-size:26px}.store-download-button{min-height:65px}.store-app-card .app-card-body{padding:20px}}
