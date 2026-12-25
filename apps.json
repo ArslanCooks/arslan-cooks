@@ -1,0 +1,24 @@
+{
+  "apps": [
+    {
+      "id": "bankpath",
+      "name": "BankPath",
+      "version": "1.0.0",
+      "updated": "2026-12-25",
+      "category": "Career & Finance",
+      "description": "A platform for banking professionals to explore career growth, compare banking grades and salaries, discover opportunities and connect with the banker community.",
+      "apk": "https://github.com/ArslanCooks/arslan-cooks/releases/download/v1.0.0/bankpath.apk",
+      "featured": true
+    },
+    {
+      "id": "dusksleep",
+      "name": "Dusk Sleep",
+      "version": "Add version",
+      "updated": "Add release date",
+      "category": "Health & Wellness",
+      "description": "Sleep monitoring and personal sleep insights.",
+      "apk": "apps/dusksleep.apk",
+      "featured": false
+    }
+  ]
+}
