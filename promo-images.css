@@ -55,3 +55,49 @@
 .creator-links a:hover { opacity:.68; border-color:currentColor; }
 .creator-links a span { font-size:13px; }
 @media (max-width:600px) { .creator-links { gap:14px 18px; } }
+
+/* Dusk Sleep download button: keep icon, label and arrow visible as one full-width button. */
+.ac-dusk-download {
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 13px;
+  width: 100%;
+  min-height: 66px;
+  box-sizing: border-box;
+  padding: 12px 17px;
+  margin-top: 18px;
+  border: 0;
+  border-radius: 14px;
+  background: #171b1e;
+  color: #fff !important;
+  text-decoration: none !important;
+  box-shadow: 0 8px 20px rgba(23,27,30,.12);
+  transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+}
+.ac-dusk-download:hover {
+  background: #2b3430;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(23,27,30,.17);
+}
+.ac-dusk-download:focus-visible { outline: 3px solid #8b91c8; outline-offset: 3px; }
+.ac-dusk-download-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 31px;
+  width: 31px;
+  height: 31px;
+}
+.ac-dusk-download-icon svg { display: block; width: 26px; height: 26px; }
+.ac-dusk-download-label {
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
+  flex-direction: column;
+  gap: 3px;
+}
+.ac-dusk-download-label strong { display: block; font-size: 14px; font-weight: 700; line-height: 1.25; }
+.ac-dusk-download-label small { display: block; color: #d1d7e0; font-size: 10px; line-height: 1.3; }
+.ac-dusk-download-arrow { flex: 0 0 auto; font-size: 23px; font-weight: 700; line-height: 1; }
+.ac-dusk-hint { margin-top: 10px; }
+@media (max-width: 760px) { .ac-dusk-download { min-height: 65px; } }
