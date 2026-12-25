@@ -1,58 +1,40 @@
-# Arslan Cooks 👻 — Android app publishing hub
+# Arslan Cooks — APK Store
 
-A static, mobile-friendly APK catalogue for GitHub Pages.
+A responsive, Apple-inspired white storefront for Android apps, with BankPath featured.
 
-## Files
-- `index.html` — responsive catalogue website
-- `apps.json` — application data; edit this to add or update apps
-- `privacy.html` — starter privacy information; edit before publishing
+## Upload to your existing GitHub Pages repository
 
-## Add an application
-Edit `apps.json` and add another object inside the `apps` array:
+1. Download and extract `arslan-cooks-apk-store.zip`.
+2. Open `https://github.com/ArslanCooks/arslan-cooks`.
+3. Upload the contents of the extracted folder to the repository root (not the enclosing folder).
+4. Keep your existing GitHub Pages source/branch setting. If Pages is configured to publish from `/ (root)`, `index.html` must be in the repository root.
+5. Upload `bankpath.apk` and `dusksleep.apk` into the `apps/` folder, or remove/edit the Dusk Sleep listing if you do not want it shown yet.
+6. Edit `apps.json` to enter accurate app versions, update dates and descriptions.
+7. Commit the changes and wait for GitHub Pages to deploy.
 
+Website URL: https://arslancooks.github.io/arslan-cooks/
+
+## Adding another app
+
+Add its APK under `apps/`, then add an object to the `apps` array in `apps.json`:
 ```json
 {
-  "name": "My App",
-  "slug": "my-app",
-  "category": "Productivity",
+  "id": "my-new-app",
+  "name": "My New App",
   "version": "1.0.0",
-  "size": "18 MB",
+  "updated": "2026-12-25",
+  "category": "Productivity",
   "description": "A short, accurate description.",
-  "features": ["Feature one", "Feature two"],
-  "packageId": "com.example.myapp",
-  "updated": "2026-12-10",
-  "downloadUrl": https://github.com/ArslanCooks/BankPathPakistan/releases/latest/download/BankPath.Pakistan_v1.0.apk",
-  "releaseUrl": "https://github.com/[YOUR-USERNAME](https://github.com/ArslanCooks/BankPathPakistan/releases/latest/download/BankPath.Pakistan_v1.0.apk)/my-app/releases",
-  "icon": "📱"
+  "apk": "apps/my-new-app.apk",
+  "featured": false
 }
 ```
+The current homepage has a dedicated featured area for BankPath and a prebuilt Dusk Sleep card. The JavaScript reads app metadata and checks APK availability for these cards. For a fully dynamic new card, add a matching card in `index.html` using the same `data-app-download` and `<id>-hint` pattern.
 
-Important:
-- `downloadUrl` must point to the exact APK asset filename in a published GitHub Release.
-- `releaseUrl` should point to the app repository's Releases page.
-- Use your real GitHub username and repository names.
-- Keep JSON valid: use double quotes, commas between fields, and no trailing comma.
-- Do not put passwords, signing keystores, API secrets, private user data, or confidential files in a public repository.
-- This website is a catalogue, not an app store and not Google Play. Users install APKs at their own discretion.
+## Notes
 
-## Publish on GitHub Pages
-1. Create a public repository named `arslan-cooks`.
-2. Upload `index.html`, `apps.json`, and `privacy.html` to the repository root.
-3. Open repository Settings → Pages.
-4. Under Build and deployment, choose Deploy from a branch.
-5. Choose `main` and `/ (root)`, then Save.
-6. Wait for deployment. Your site URL will look like `https://YOUR-USERNAME.github.io/arslan-cooks/`.
-
-## Publish APKs
-For each app, create a separate public repository, e.g. `my-app`.
-1. Open Releases → Draft a new release.
-2. Create a tag such as `v1.0.0`.
-3. Upload your signed APK. Keep its asset filename stable, e.g. `my-app.apk`.
-4. Publish the release.
-5. Put the exact release asset URL in `apps.json`, then commit the change.
-
-For an asset named `my-app.apk`, the standard latest-release URL is:
-`https://github.com/YOUR-USERNAME/my-app/releases/latest/download/my-app.apk`
-
-## Updates
-Build a new signed APK using the same Android application ID and signing key, increase versionCode/versionName, then publish a new release. Update the website's version and date in `apps.json`. Keep a secure backup of your signing key and passwords.
+- This is a static website; it does not upload files to GitHub automatically.
+- Replace placeholder app details with verified information before publishing.
+- GitHub Pages serves files publicly. Anyone with the URL can download APKs you upload.
+- Consider publishing large APKs as GitHub Release assets instead of committing them to the repository.
+- APK downloads are not the same as Google Play distribution. Users may see Android's unknown-app installation warning.
